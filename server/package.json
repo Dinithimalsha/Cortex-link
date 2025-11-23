@@ -1,0 +1,35 @@
+{
+    "name": "cortex-link-server",
+    "version": "1.0.0",
+    "description": "Distributed backend for Cortex-Link multi-operator system",
+    "main": "dist/index.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "jest"
+    },
+    "keywords": [
+        "websocket",
+        "socket.io",
+        "distributed",
+        "cognitive-load"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "socket.io": "^4.6.1",
+        "cors": "^2.8.5"
+    },
+    "devDependencies": {
+        "@types/express": "^4.17.17",
+        "@types/cors": "^2.8.13",
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0",
+        "ts-node-dev": "^2.0.0",
+        "jest": "^29.5.0",
+        "@types/jest": "^29.5.0",
+        "ts-jest": "^29.1.0"
+    }
+}

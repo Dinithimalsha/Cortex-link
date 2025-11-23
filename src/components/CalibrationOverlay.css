@@ -1,0 +1,32 @@
+.calibration-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calibration-instruction {
+    position: absolute;
+    top: 40%;
+    text-align: center;
+    color: white;
+    pointer-events: none;
+}
+
+.calibration-point {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ef4444;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    border: 2px solid white;
+    box-shadow: 0 0 10px #ef4444;
+}
