@@ -69,24 +69,24 @@ graph TB
 
 ## ✨ Features
 
-### 🤖 Phase 1: The Simulation
+### Phase 1: The Simulation
 - **20-Drone Fleet Simulator** running in a Web Worker
 - **3D Map View** (Three.js) with real-time position tracking
 - **Dense Telemetry Grid** creating intentional information overload
 - **Chaos Events**: Random battery failures, errors, wind gusts
 
-### 👁️ Phase 2: Multi-Sensor Integration
+### Phase 2: Multi-Sensor Integration
 - **Eye Tracking** via WebGazer.js (9-point calibration)
 - **Gaze Velocity** calculation for Tunnel Vision detection
 - **BLE Heart Rate Monitor** integration
 - **HRV/Stress Index** calculation from RR intervals
 
-### 🧠 Phase 3: Adaptive Logic
+### Phase 3: Adaptive Logic
 - **Heuristic State Machine**: NORMAL → FOCUSED → CRITICAL
 - **Dynamic Telemetry Grid**: Columns/rows fade based on stress
 - **Framer Motion** transitions for smooth UI elasticity
 
-### 🎵 Phase 4: Data Sonification
+### Phase 4: Data Sonification
 - **Musical Chords** mapped to fleet health (Major/Minor/Diminished)
 - **Voice Synthesis** in CRITICAL mode ("3 drones offline")
 - **Mute Toggle** with animated pulse visualizer
